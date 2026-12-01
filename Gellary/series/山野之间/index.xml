@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>山野之间 on 光 与 影</title>
+		<link>https://example.org/series/%E5%B1%B1%E9%87%8E%E4%B9%8B%E9%97%B4/</link>
+		<description>Recent content in 山野之间 on 光 与 影</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+			<copyright>wanqian6311</copyright>
+		
+		
+			<lastBuildDate>Sun, 18 Oct 2026 07:12:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://example.org/series/%E5%B1%B1%E9%87%8E%E4%B9%8B%E9%97%B4/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>贡嘎日照金山</title>
+				<link>https://example.org/photos/gongga-sunrise/</link>
+				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
+				<guid>https://example.org/photos/gongga-sunrise/</guid>
+				<description>&lt;p&gt;在垭口守了三个清晨。前两次云层太厚，第三次天光终于从东南方向压过来，雪线先变成粉色，然后一路烧成金色。&lt;/p&gt;&#xA;&lt;p&gt;只持续了四分钟。长焦压缩之后，山体显得比肉眼看到的更近一些。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>雾中森林</title>
+				<link>https://example.org/photos/forest-mist/</link>
+				<pubDate>Sat, 11 Apr 2026 06:28:00 +0800</pubDate>
+				<guid>https://example.org/photos/forest-mist/</guid>
+				<description>&lt;p&gt;雨停之后的第一个早晨，雾从山谷往上爬。树一根一根退到雾里，层次是自己长出来的。&lt;/p&gt;&#xA;&lt;p&gt;不需要后期加对比，中画幅的宽容度把最亮的那束光留住了。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

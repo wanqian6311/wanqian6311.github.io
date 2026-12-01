@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>系列 on 光 与 影</title>
+		<link>https://example.org/series/</link>
+		<description>Recent content in 系列 on 光 与 影</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+			<copyright>wanqian6311</copyright>
+		
+		
+			<lastBuildDate>Sun, 18 Oct 2026 07:12:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://example.org/series/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>山野之间</title>
+				<link>https://example.org/series/%E5%B1%B1%E9%87%8E%E4%B9%8B%E9%97%B4/</link>
+				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
+				<guid>https://example.org/series/%E5%B1%B1%E9%87%8E%E4%B9%8B%E9%97%B4/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

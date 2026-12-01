@@ -1,13 +1,124 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Tags on Levin的小屋</title>
-    <link>https://wanqian6311.github.io/Gellary/tags/</link>
-    <description>Recent content in Tags on Levin的小屋</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <managingEditor>wanqian6311@1gmail.com (Levin)</managingEditor>
-    <webMaster>wanqian6311@1gmail.com (Levin)</webMaster>
-    <atom:link href="https://wanqian6311.github.io/Gellary/tags/index.xml" rel="self" type="application/rss+xml" />
-  </channel>
+	<channel>
+		<title>标签 on 光 与 影</title>
+		<link>https://example.org/tags/</link>
+		<description>Recent content in 标签 on 光 与 影</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+			<copyright>wanqian6311</copyright>
+		
+		
+			<lastBuildDate>Sun, 08 Nov 2026 18:42:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>城市</title>
+				<link>https://example.org/tags/%E5%9F%8E%E5%B8%82/</link>
+				<pubDate>Sun, 08 Nov 2026 18:42:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E5%9F%8E%E5%B8%82/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>夜景</title>
+				<link>https://example.org/tags/%E5%A4%9C%E6%99%AF/</link>
+				<pubDate>Sun, 08 Nov 2026 18:42:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E5%A4%9C%E6%99%AF/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>长曝光</title>
+				<link>https://example.org/tags/%E9%95%BF%E6%9B%9D%E5%85%89/</link>
+				<pubDate>Sun, 08 Nov 2026 18:42:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E9%95%BF%E6%9B%9D%E5%85%89/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>川西</title>
+				<link>https://example.org/tags/%E5%B7%9D%E8%A5%BF/</link>
+				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E5%B7%9D%E8%A5%BF/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>风光</title>
+				<link>https://example.org/tags/%E9%A3%8E%E5%85%89/</link>
+				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E9%A3%8E%E5%85%89/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>雪山</title>
+				<link>https://example.org/tags/%E9%9B%AA%E5%B1%B1/</link>
+				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E9%9B%AA%E5%B1%B1/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>胶片感</title>
+				<link>https://example.org/tags/%E8%83%B6%E7%89%87%E6%84%9F/</link>
+				<pubDate>Mon, 21 Sep 2026 15:36:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E8%83%B6%E7%89%87%E6%84%9F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>街头</title>
+				<link>https://example.org/tags/%E8%A1%97%E5%A4%B4/</link>
+				<pubDate>Mon, 21 Sep 2026 15:36:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E8%A1%97%E5%A4%B4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>人文</title>
+				<link>https://example.org/tags/%E4%BA%BA%E6%96%87/</link>
+				<pubDate>Mon, 21 Sep 2026 15:36:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E4%BA%BA%E6%96%87/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>沙漠</title>
+				<link>https://example.org/tags/%E6%B2%99%E6%BC%A0/</link>
+				<pubDate>Fri, 14 Aug 2026 23:48:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E6%B2%99%E6%BC%A0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>星空</title>
+				<link>https://example.org/tags/%E6%98%9F%E7%A9%BA/</link>
+				<pubDate>Fri, 14 Aug 2026 23:48:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E6%98%9F%E7%A9%BA/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>银河</title>
+				<link>https://example.org/tags/%E9%93%B6%E6%B2%B3/</link>
+				<pubDate>Fri, 14 Aug 2026 23:48:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E9%93%B6%E6%B2%B3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>海景</title>
+				<link>https://example.org/tags/%E6%B5%B7%E6%99%AF/</link>
+				<pubDate>Sun, 03 May 2026 19:05:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E6%B5%B7%E6%99%AF/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>晨雾</title>
+				<link>https://example.org/tags/%E6%99%A8%E9%9B%BE/</link>
+				<pubDate>Sat, 11 Apr 2026 06:28:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E6%99%A8%E9%9B%BE/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>森林</title>
+				<link>https://example.org/tags/%E6%A3%AE%E6%9E%97/</link>
+				<pubDate>Sat, 11 Apr 2026 06:28:00 +0800</pubDate>
+				<guid>https://example.org/tags/%E6%A3%AE%E6%9E%97/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

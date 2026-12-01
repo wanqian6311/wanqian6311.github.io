@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>夜景 on 光 与 影</title>
+		<link>https://example.org/tags/%E5%A4%9C%E6%99%AF/</link>
+		<description>Recent content in 夜景 on 光 与 影</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+			<copyright>wanqian6311</copyright>
+		
+		
+			<lastBuildDate>Sun, 08 Nov 2026 18:42:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://example.org/tags/%E5%A4%9C%E6%99%AF/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>外滩夜色</title>
+				<link>https://example.org/photos/bund-night/</link>
+				<pubDate>Sun, 08 Nov 2026 18:42:00 +0800</pubDate>
+				<guid>https://example.org/photos/bund-night/</guid>
+				<description>&lt;p&gt;蓝调时刻只有二十几分钟。天光还没有完全退去，楼宇的灯已经亮起来，这时候水面像一块被擦干净的玻璃。&lt;/p&gt;&#xA;&lt;p&gt;三脚架架在护栏边，等一艘游船从画面里横穿过去，快门就一直开着。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
