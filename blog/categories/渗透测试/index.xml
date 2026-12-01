@@ -1,1 +1,406 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>渗透测试 on Levin的小屋</title><link>https://wanqian6311.github.io/blog/categories/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/</link><description>Recent content in 渗透测试 on Levin的小屋</description><generator>Hugo</generator><language>zh-CN</language><managingEditor>wanqian6311@gmail.com (wanqian6311)</managingEditor><webMaster>wanqian6311@gmail.com (wanqian6311)</webMaster><lastBuildDate>Sat, 31 Jan 2026 20:22:27 +0800</lastBuildDate><atom:link href="https://wanqian6311.github.io/blog/categories/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/index.xml" rel="self" type="application/rss+xml"/><item><title>sqlmap命令详解</title><link>https://wanqian6311.github.io/blog/posts/sqlmap%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3/</link><pubDate>Sat, 31 Jan 2026 20:16:47 +0800</pubDate><author>wanqian6311@gmail.com (wanqian6311)</author><guid>https://wanqian6311.github.io/blog/posts/sqlmap%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3/</guid><description/></item><item><title>渗透测试</title><link>https://wanqian6311.github.io/blog/posts/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/</link><pubDate>Sun, 19 Jan 2025 01:16:05 +0800</pubDate><author>wanqian6311@gmail.com (wanqian6311)</author><guid>https://wanqian6311.github.io/blog/posts/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/</guid><description>&lt;h2 id="kali-linux-渗透测试工具链"&gt;&lt;strong&gt;Kali Linux 渗透测试工具链&lt;/strong&gt;&lt;/h2&gt;&#10;&lt;hr&gt;&#10;&lt;p&gt;&lt;img&#10; class="lazyload"&#10; src="https://wanqian6311.github.io/blog/svg/loading.min.svg"&#10; data-src="https://wanqian6311.github.io/blog/images/%e6%b8%97%e9%80%8f%e6%b5%8b%e8%af%95/img/Pasted-image20250705230202.png"&#10; data-srcset="https://wanqian6311.github.io/blog/images/%e6%b8%97%e9%80%8f%e6%b5%8b%e8%af%95/img/Pasted-image20250705230202.png, https://wanqian6311.github.io/blog/images/%e6%b8%97%e9%80%8f%e6%b5%8b%e8%af%95/img/Pasted-image20250705230202.png 1.5x, https://wanqian6311.github.io/blog/images/%e6%b8%97%e9%80%8f%e6%b5%8b%e8%af%95/img/Pasted-image20250705230202.png 2x"&#10; data-sizes="auto"&#10; alt="https://wanqian6311.github.io/blog/images/渗透测试/img/Pasted-image20250705230202.png"&#10; title="https://wanqian6311.github.io/blog/images/渗透测试/img/Pasted-image20250705230202.png" /&gt;&lt;/p&gt;&#10;&lt;h3 id="1-信息收集"&gt;&lt;strong&gt;1. 信息收集&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Nmap&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;端口扫描与服务识别&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;nmap -sV -sC -oA scan 10.10.11.51&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Masscan&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;快速全网扫描&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;masscan -p1-65535 10.10.11.51 --rate=1000&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Amass&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;子域名枚举&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;amass enum -d sequel.htb&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Sublist3r&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;多源子域名收集&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;sublist3r -d sequel.htb&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;DNSenum&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;DNS 信息枚举&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;dnsenum sequel.htb&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;theHarvester&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;邮箱/子域名收集&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;theHarvester -d sequel.htb -b all&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="2-漏洞扫描"&gt;&lt;strong&gt;2. 漏洞扫描&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Nessus&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;全面漏洞扫描&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，配置目标 IP 即可&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;OpenVAS&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;开源漏洞扫描&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;omp -u admin -w password --xml=&amp;quot;&amp;lt;target&amp;gt;&amp;lt;hosts&amp;gt;10.10.11.51&amp;lt;/hosts&amp;gt;&amp;lt;/target&amp;gt;&amp;quot;&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Nikto&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;Web 服务漏洞扫描&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;nikto -h http://10.10.11.51&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Wapiti&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;Web 应用漏洞检测&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;wapiti -u http://10.10.11.51 -v 2&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Lynis&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;本地系统安全审计&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;lynis audit system&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="3-漏洞利用"&gt;&lt;strong&gt;3. 漏洞利用&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Metasploit&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;综合漏洞利用框架&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;use exploit/windows/smb/ms17_010_eternalblue&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;SQLMap&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;SQL 注入检测与利用&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;sqlmap -u &amp;quot;http://10.10.11.51/login&amp;quot; --data=&amp;quot;username=test&amp;amp;password=test&amp;quot;&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;ExploitDB&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;漏洞利用代码库&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;searchsploit eternalblue&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Burp Suite&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;Web 应用漏洞利用&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，配置代理即可&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;CrackMapExec&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;内网渗透工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;crackmapexec smb 10.10.11.51 -u users.txt -p passwords.txt&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="4-密码破解"&gt;&lt;strong&gt;4. 密码破解&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Hashcat&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;GPU 加速密码破解&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;hashcat -m 1000 hashes.txt rockyou.txt&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;John the Ripper&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;多模式密码破解&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;john --format=nt hashes.txt&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Hydra&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;在线密码爆破&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;hydra -L users.txt -P passwords.txt ssh://10.10.11.51&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Medusa&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;多协议密码爆破&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;medusa -h 10.10.11.51 -U users.txt -P passwords.txt -M ssh&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;CeWL&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;自定义字典生成&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;cewl http://10.10.11.51 -w custom_dict.txt&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="5-后渗透与横向移动"&gt;&lt;strong&gt;5. 后渗透与横向移动&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Mimikatz&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;Windows 凭证提取&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;sekurlsa::logonpasswords&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;BloodHound&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;Active Directory 攻击路径分析&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;SharpHound.exe -c All&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Empire&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;PowerShell 后渗透框架&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;usestager launcher powershell&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Cobalt Strike&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;高级威胁模拟工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，配置监听器即可&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Powersploit&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;PowerShell 渗透工具集&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;Invoke-Mimikatz -DumpCreds&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="6-报告生成"&gt;&lt;strong&gt;6. 报告生成&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Dradis&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;渗透测试协作与报告生成&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，导入扫描结果&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Serpico&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;自动化报告生成工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，配置模板即可&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Metasploit&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;导出扫描结果&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;db_export -f xml report.xml&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Faraday&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;渗透测试协作平台&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，集成多工具结果&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="7-无线网络渗透"&gt;&lt;strong&gt;7. 无线网络渗透&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Aircrack-ng&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;无线网络破解&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;aircrack-ng -w rockyou.txt capture.cap&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Kismet&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;无线网络探测&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;kismet -c wlan0&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Reaver&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;WPS 破解&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;reaver -i wlan0mon -b 00:11:22:33:44:55&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Wifite&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;自动化无线攻击工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;wifite --wps --bully&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="8-社会工程学"&gt;&lt;strong&gt;8. 社会工程学&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Social-Engineer Toolkit (SET)&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;社会工程学攻击框架&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，选择攻击模块即可&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Phishing Frenzy&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;钓鱼攻击平台&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，配置钓鱼页面&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Gophish&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;开源钓鱼框架&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，配置邮件模板&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="9-逆向工程"&gt;&lt;strong&gt;9. 逆向工程&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Ghidra&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;逆向工程分析&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，加载二进制文件&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Radare2&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;命令行逆向工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;r2 -A binary_file&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;IDA Pro&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;高级逆向工程工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，加载二进制文件&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Binwalk&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;固件分析与提取&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;binwalk firmware.bin&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="10-其他实用工具"&gt;&lt;strong&gt;10. 其他实用工具&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;table&gt;&#10;&#9;&lt;thead&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;工具名称&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;用途&lt;/th&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;th&gt;示例命令&lt;/th&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/thead&gt;&#10;&#9;&lt;tbody&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Wireshark&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;网络流量分析&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;图形化界面，加载抓包文件&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Tcpdump&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;命令行抓包工具&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;tcpdump -i eth0 -w capture.pcap&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Netcat&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;网络调试与后门&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;nc -lvp 4444&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&#9;&#9;&lt;tr&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;strong&gt;Ettercap&lt;/strong&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;ARP 欺骗与中间人攻击&lt;/td&gt;&#10;&#9;&#9;&#9;&#9;&#9;&lt;td&gt;&lt;code&gt;ettercap -T -i eth0 -M arp&lt;/code&gt;&lt;/td&gt;&#10;&#9;&#9;&#9;&lt;/tr&gt;&#10;&#9;&lt;/tbody&gt;&#10;&lt;/table&gt;&#10;&lt;hr&gt;&#10;&lt;h3 id="-工具链集成与自动化"&gt;&lt;strong&gt;🔧 工具链集成与自动化&lt;/strong&gt;&lt;/h3&gt;&#10;&lt;h4 id="1-使用自动化框架"&gt;&lt;strong&gt;1. 使用自动化框架&lt;/strong&gt;&lt;/h4&gt;&#10;&lt;ul&gt;&#10;&lt;li&gt;&#10;&lt;p&gt;&lt;strong&gt;AutoRecon&lt;/strong&gt;：&lt;/p&gt;&#10;&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;autorecon 10.10.11.51&#10;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;自动执行 Nmap、Nikto、Dirb 等工具，生成结构化报告。&lt;/p&gt;&#10;&lt;/li&gt;&#10;&lt;li&gt;&#10;&lt;p&gt;&lt;strong&gt;Recon-ng&lt;/strong&gt;：&lt;/p&gt;&#10;&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;recon-ng -m recon/domains-hosts/shodan_hostname -c &lt;span class="s2"&gt;&amp;#34;set SOURCE sequel.htb&amp;#34;&lt;/span&gt;&#10;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;自动化信息收集与漏洞扫描。&lt;/p&gt;&#10;&lt;/li&gt;&#10;&lt;/ul&gt;</description></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>渗透测试 - 分类 - Levin的小屋</title><link>https://wanqian6311.github.io/blog/categories/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/</link><description>渗透测试 - 分类 - Levin的小屋</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><lastBuildDate>Sat, 31 Jan 2026 20:16:47 +0800</lastBuildDate><atom:link href="https://wanqian6311.github.io/blog/categories/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/" rel="self" type="application/rss+xml"/><item><title>sqlmap命令详解</title><link>https://wanqian6311.github.io/blog/posts/sqlmap%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3/</link><pubDate>Sat, 31 Jan 2026 20:16:47 +0800</pubDate><author>xxxx</author><guid>https://wanqian6311.github.io/blog/posts/sqlmap%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3/</guid><description>学习爱好者</description></item><item><title>渗透测试</title><link>https://wanqian6311.github.io/blog/posts/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/</link><pubDate>Sun, 19 Jan 2025 01:16:05 +0800</pubDate><author>xxxx</author><guid>https://wanqian6311.github.io/blog/posts/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/</guid><description><![CDATA[<h2 id="kali-linux-渗透测试工具链"><strong>Kali Linux 渗透测试工具链</strong></h2>
+<hr>
+<p></p>
+<h3 id="1-信息收集"><strong>1. 信息收集</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Nmap</strong></td>
+        <td>端口扫描与服务识别</td>
+        <td><code>nmap -sV -sC -oA scan 10.10.11.51</code></td>
+      </tr>
+      <tr>
+        <td><strong>Masscan</strong></td>
+        <td>快速全网扫描</td>
+        <td><code>masscan -p1-65535 10.10.11.51 --rate=1000</code></td>
+      </tr>
+      <tr>
+        <td><strong>Amass</strong></td>
+        <td>子域名枚举</td>
+        <td><code>amass enum -d sequel.htb</code></td>
+      </tr>
+      <tr>
+        <td><strong>Sublist3r</strong></td>
+        <td>多源子域名收集</td>
+        <td><code>sublist3r -d sequel.htb</code></td>
+      </tr>
+      <tr>
+        <td><strong>DNSenum</strong></td>
+        <td>DNS 信息枚举</td>
+        <td><code>dnsenum sequel.htb</code></td>
+      </tr>
+      <tr>
+        <td><strong>theHarvester</strong></td>
+        <td>邮箱/子域名收集</td>
+        <td><code>theHarvester -d sequel.htb -b all</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="2-漏洞扫描"><strong>2. 漏洞扫描</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Nessus</strong></td>
+        <td>全面漏洞扫描</td>
+        <td>图形化界面，配置目标 IP 即可</td>
+      </tr>
+      <tr>
+        <td><strong>OpenVAS</strong></td>
+        <td>开源漏洞扫描</td>
+        <td><code>omp -u admin -w password --xml=&quot;&lt;target&gt;&lt;hosts&gt;10.10.11.51&lt;/hosts&gt;&lt;/target&gt;&quot;</code></td>
+      </tr>
+      <tr>
+        <td><strong>Nikto</strong></td>
+        <td>Web 服务漏洞扫描</td>
+        <td><code>nikto -h http://10.10.11.51</code></td>
+      </tr>
+      <tr>
+        <td><strong>Wapiti</strong></td>
+        <td>Web 应用漏洞检测</td>
+        <td><code>wapiti -u http://10.10.11.51 -v 2</code></td>
+      </tr>
+      <tr>
+        <td><strong>Lynis</strong></td>
+        <td>本地系统安全审计</td>
+        <td><code>lynis audit system</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="3-漏洞利用"><strong>3. 漏洞利用</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Metasploit</strong></td>
+        <td>综合漏洞利用框架</td>
+        <td><code>use exploit/windows/smb/ms17_010_eternalblue</code></td>
+      </tr>
+      <tr>
+        <td><strong>SQLMap</strong></td>
+        <td>SQL 注入检测与利用</td>
+        <td><code>sqlmap -u &quot;http://10.10.11.51/login&quot; --data=&quot;username=test&amp;password=test&quot;</code></td>
+      </tr>
+      <tr>
+        <td><strong>ExploitDB</strong></td>
+        <td>漏洞利用代码库</td>
+        <td><code>searchsploit eternalblue</code></td>
+      </tr>
+      <tr>
+        <td><strong>Burp Suite</strong></td>
+        <td>Web 应用漏洞利用</td>
+        <td>图形化界面，配置代理即可</td>
+      </tr>
+      <tr>
+        <td><strong>CrackMapExec</strong></td>
+        <td>内网渗透工具</td>
+        <td><code>crackmapexec smb 10.10.11.51 -u users.txt -p passwords.txt</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="4-密码破解"><strong>4. 密码破解</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Hashcat</strong></td>
+        <td>GPU 加速密码破解</td>
+        <td><code>hashcat -m 1000 hashes.txt rockyou.txt</code></td>
+      </tr>
+      <tr>
+        <td><strong>John the Ripper</strong></td>
+        <td>多模式密码破解</td>
+        <td><code>john --format=nt hashes.txt</code></td>
+      </tr>
+      <tr>
+        <td><strong>Hydra</strong></td>
+        <td>在线密码爆破</td>
+        <td><code>hydra -L users.txt -P passwords.txt ssh://10.10.11.51</code></td>
+      </tr>
+      <tr>
+        <td><strong>Medusa</strong></td>
+        <td>多协议密码爆破</td>
+        <td><code>medusa -h 10.10.11.51 -U users.txt -P passwords.txt -M ssh</code></td>
+      </tr>
+      <tr>
+        <td><strong>CeWL</strong></td>
+        <td>自定义字典生成</td>
+        <td><code>cewl http://10.10.11.51 -w custom_dict.txt</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="5-后渗透与横向移动"><strong>5. 后渗透与横向移动</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Mimikatz</strong></td>
+        <td>Windows 凭证提取</td>
+        <td><code>sekurlsa::logonpasswords</code></td>
+      </tr>
+      <tr>
+        <td><strong>BloodHound</strong></td>
+        <td>Active Directory 攻击路径分析</td>
+        <td><code>SharpHound.exe -c All</code></td>
+      </tr>
+      <tr>
+        <td><strong>Empire</strong></td>
+        <td>PowerShell 后渗透框架</td>
+        <td><code>usestager launcher powershell</code></td>
+      </tr>
+      <tr>
+        <td><strong>Cobalt Strike</strong></td>
+        <td>高级威胁模拟工具</td>
+        <td>图形化界面，配置监听器即可</td>
+      </tr>
+      <tr>
+        <td><strong>Powersploit</strong></td>
+        <td>PowerShell 渗透工具集</td>
+        <td><code>Invoke-Mimikatz -DumpCreds</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="6-报告生成"><strong>6. 报告生成</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Dradis</strong></td>
+        <td>渗透测试协作与报告生成</td>
+        <td>图形化界面，导入扫描结果</td>
+      </tr>
+      <tr>
+        <td><strong>Serpico</strong></td>
+        <td>自动化报告生成工具</td>
+        <td>图形化界面，配置模板即可</td>
+      </tr>
+      <tr>
+        <td><strong>Metasploit</strong></td>
+        <td>导出扫描结果</td>
+        <td><code>db_export -f xml report.xml</code></td>
+      </tr>
+      <tr>
+        <td><strong>Faraday</strong></td>
+        <td>渗透测试协作平台</td>
+        <td>图形化界面，集成多工具结果</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="7-无线网络渗透"><strong>7. 无线网络渗透</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Aircrack-ng</strong></td>
+        <td>无线网络破解</td>
+        <td><code>aircrack-ng -w rockyou.txt capture.cap</code></td>
+      </tr>
+      <tr>
+        <td><strong>Kismet</strong></td>
+        <td>无线网络探测</td>
+        <td><code>kismet -c wlan0</code></td>
+      </tr>
+      <tr>
+        <td><strong>Reaver</strong></td>
+        <td>WPS 破解</td>
+        <td><code>reaver -i wlan0mon -b 00:11:22:33:44:55</code></td>
+      </tr>
+      <tr>
+        <td><strong>Wifite</strong></td>
+        <td>自动化无线攻击工具</td>
+        <td><code>wifite --wps --bully</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="8-社会工程学"><strong>8. 社会工程学</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Social-Engineer Toolkit (SET)</strong></td>
+        <td>社会工程学攻击框架</td>
+        <td>图形化界面，选择攻击模块即可</td>
+      </tr>
+      <tr>
+        <td><strong>Phishing Frenzy</strong></td>
+        <td>钓鱼攻击平台</td>
+        <td>图形化界面，配置钓鱼页面</td>
+      </tr>
+      <tr>
+        <td><strong>Gophish</strong></td>
+        <td>开源钓鱼框架</td>
+        <td>图形化界面，配置邮件模板</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="9-逆向工程"><strong>9. 逆向工程</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Ghidra</strong></td>
+        <td>逆向工程分析</td>
+        <td>图形化界面，加载二进制文件</td>
+      </tr>
+      <tr>
+        <td><strong>Radare2</strong></td>
+        <td>命令行逆向工具</td>
+        <td><code>r2 -A binary_file</code></td>
+      </tr>
+      <tr>
+        <td><strong>IDA Pro</strong></td>
+        <td>高级逆向工程工具</td>
+        <td>图形化界面，加载二进制文件</td>
+      </tr>
+      <tr>
+        <td><strong>Binwalk</strong></td>
+        <td>固件分析与提取</td>
+        <td><code>binwalk firmware.bin</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="10-其他实用工具"><strong>10. 其他实用工具</strong></h3>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>工具名称</th>
+        <th>用途</th>
+        <th>示例命令</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Wireshark</strong></td>
+        <td>网络流量分析</td>
+        <td>图形化界面，加载抓包文件</td>
+      </tr>
+      <tr>
+        <td><strong>Tcpdump</strong></td>
+        <td>命令行抓包工具</td>
+        <td><code>tcpdump -i eth0 -w capture.pcap</code></td>
+      </tr>
+      <tr>
+        <td><strong>Netcat</strong></td>
+        <td>网络调试与后门</td>
+        <td><code>nc -lvp 4444</code></td>
+      </tr>
+      <tr>
+        <td><strong>Ettercap</strong></td>
+        <td>ARP 欺骗与中间人攻击</td>
+        <td><code>ettercap -T -i eth0 -M arp</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h3 id="-工具链集成与自动化"><strong>🔧 工具链集成与自动化</strong></h3>
+<h4 id="1-使用自动化框架"><strong>1. 使用自动化框架</strong></h4>
+<ul>
+<li>
+<p><strong>AutoRecon</strong>：</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <button type="button" class="code-title link-like" aria-expanded="true" aria-label="bash"><svg class="icon arrow" viewBox="0 0 256 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></button>
+        <span class="ellipses"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 256a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm168 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm224-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/></svg></span>
+        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="true"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
+        <button type="button" class="wrap-toggle link-like" title="自动换行" aria-label="自动换行" aria-pressed="false"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.25em" height="1em" aria-hidden="true"><path d="M2 3.5h12M2 8h9.25a2.5 2.5 0 0 1 0 5H8M2 12.5h3.5M9.75 11.25 8 13l1.75 1.75"/></svg></button>
+        <button type="button" class="copy link-like" title="复制到剪贴板" aria-label="复制到剪贴板" data-copied="成功" data-copy-failed="失败"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></svg></button><span class="copy-status" role="status"></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">autorecon 10.10.11.51</span></span></code></pre></div></div>
+<p>自动执行 Nmap、Nikto、Dirb 等工具，生成结构化报告。</p>
+</li>
+<li>
+<p><strong>Recon-ng</strong>：</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <button type="button" class="code-title link-like" aria-expanded="true" aria-label="bash"><svg class="icon arrow" viewBox="0 0 256 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></button>
+        <span class="ellipses"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 256a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm168 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm224-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/></svg></span>
+        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="true"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
+        <button type="button" class="wrap-toggle link-like" title="自动换行" aria-label="自动换行" aria-pressed="false"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.25em" height="1em" aria-hidden="true"><path d="M2 3.5h12M2 8h9.25a2.5 2.5 0 0 1 0 5H8M2 12.5h3.5M9.75 11.25 8 13l1.75 1.75"/></svg></button>
+        <button type="button" class="copy link-like" title="复制到剪贴板" aria-label="复制到剪贴板" data-copied="成功" data-copy-failed="失败"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></svg></button><span class="copy-status" role="status"></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">recon-ng -m recon/domains-hosts/shodan_hostname -c <span class="s2">&#34;set SOURCE sequel.htb&#34;</span></span></span></code></pre></div></div>
+<p>自动化信息收集与漏洞扫描。</p>
+</li>
+</ul>]]></description></item></channel></rss>
