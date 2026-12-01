@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Levin的小屋</title>
+    <title>Levin 的摄影集 on Levin的小屋</title>
     <link>https://wanqian6311.github.io/Gellary/</link>
-    <description>Recent content on Levin的小屋</description>
+    <description>Recent content in Levin 的摄影集 on Levin的小屋</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-CN</language>
     <managingEditor>wanqian6311@1gmail.com (Levin)</managingEditor>
     <webMaster>wanqian6311@1gmail.com (Levin)</webMaster>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://wanqian6311.github.io/Gellary/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>示例相册</title>
-      <link>https://wanqian6311.github.io/Gellary/posts/sample/</link>
+      <link>https://wanqian6311.github.io/Gellary/sample/</link>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><author>wanqian6311@1gmail.com (Levin)</author>
-      <guid>https://wanqian6311.github.io/Gellary/posts/sample/</guid>
+      <guid>https://wanqian6311.github.io/Gellary/sample/</guid>
       <description>本相册用于验证 Hugo Gallery 的图片资源、封面与灯箱功能。请勿使用 WebP 图片。</description>
     </item>
   </channel>

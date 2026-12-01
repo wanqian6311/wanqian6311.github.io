@@ -2,16 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://wanqian6311.github.io/Gellary/posts/sample/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wanqian6311.github.io/Gellary/posts/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wanqian6311.github.io/Gellary/</loc>
+    <loc>https://wanqian6311.github.io/Gellary/sample/</loc>
     <lastmod>2026-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://wanqian6311.github.io/Gellary/categories/</loc>
+  </url><url>
+    <loc>https://wanqian6311.github.io/Gellary/</loc>
   </url><url>
     <loc>https://wanqian6311.github.io/Gellary/tags/</loc>
   </url>
