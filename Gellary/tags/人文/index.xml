@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>人文 on 光 与 影</title>
-		<link>https://example.org/tags/%E4%BA%BA%E6%96%87/</link>
+		<link>https://wanqian6311.github.io/Gellary/tags/%E4%BA%BA%E6%96%87/</link>
 		<description>Recent content in 人文 on 光 与 影</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Mon, 21 Sep 2026 15:36:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/%E4%BA%BA%E6%96%87/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wanqian6311.github.io/Gellary/tags/%E4%BA%BA%E6%96%87/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>巷口的手艺人</title>
-				<link>https://example.org/photos/old-town-portrait/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/old-town-portrait/</link>
 				<pubDate>Mon, 21 Sep 2026 15:36:00 +0800</pubDate>
-				<guid>https://example.org/photos/old-town-portrait/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/old-town-portrait/</guid>
 				<description>&lt;p&gt;下午四点多的光从巷子另一头斜进来，落在门框和手上。他正在削一根竹子，没有抬头。&lt;/p&gt;&#xA;&lt;p&gt;我蹲下来，等他把手抬起来的那一下。全开光圈，背景的门板和石板路都化开了。&lt;/p&gt;</description>
 			</item>
 	</channel>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>作品集 on 光 与 影</title>
-		<link>https://example.org/photos/</link>
+		<link>https://wanqian6311.github.io/Gellary/photos/</link>
 		<description>Recent content in 作品集 on 光 与 影</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -14,54 +14,54 @@
 		
 			<lastBuildDate>Sun, 22 Nov 2026 08:52:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://example.org/photos/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wanqian6311.github.io/Gellary/photos/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>库拉岗日雪山</title>
-				<link>https://example.org/photos/xizang/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/xizang/</link>
 				<pubDate>Sun, 22 Nov 2026 08:52:00 +0800</pubDate>
-				<guid>https://example.org/photos/xizang/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/xizang/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>外滩夜色</title>
-				<link>https://example.org/photos/bund-night/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/bund-night/</link>
 				<pubDate>Sun, 08 Nov 2026 18:42:00 +0800</pubDate>
-				<guid>https://example.org/photos/bund-night/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/bund-night/</guid>
 				<description>&lt;p&gt;蓝调时刻只有二十几分钟。天光还没有完全退去，楼宇的灯已经亮起来，这时候水面像一块被擦干净的玻璃。&lt;/p&gt;&#xA;&lt;p&gt;三脚架架在护栏边，等一艘游船从画面里横穿过去，快门就一直开着。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>贡嘎日照金山</title>
-				<link>https://example.org/photos/gongga-sunrise/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/gongga-sunrise/</link>
 				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
-				<guid>https://example.org/photos/gongga-sunrise/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/gongga-sunrise/</guid>
 				<description>&lt;p&gt;在垭口守了三个清晨。前两次云层太厚，第三次天光终于从东南方向压过来，雪线先变成粉色，然后一路烧成金色。&lt;/p&gt;&#xA;&lt;p&gt;只持续了四分钟。长焦压缩之后，山体显得比肉眼看到的更近一些。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>巷口的手艺人</title>
-				<link>https://example.org/photos/old-town-portrait/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/old-town-portrait/</link>
 				<pubDate>Mon, 21 Sep 2026 15:36:00 +0800</pubDate>
-				<guid>https://example.org/photos/old-town-portrait/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/old-town-portrait/</guid>
 				<description>&lt;p&gt;下午四点多的光从巷子另一头斜进来，落在门框和手上。他正在削一根竹子，没有抬头。&lt;/p&gt;&#xA;&lt;p&gt;我蹲下来，等他把手抬起来的那一下。全开光圈，背景的门板和石板路都化开了。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>沙丘银河</title>
-				<link>https://example.org/photos/desert-milkyway/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/desert-milkyway/</link>
 				<pubDate>Fri, 14 Aug 2026 23:48:00 +0800</pubDate>
-				<guid>https://example.org/photos/desert-milkyway/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/desert-milkyway/</guid>
 				<description>&lt;p&gt;沙漠里没有一盏多余的人造光，银河的亮度足够把沙脊的轮廓照出来。&lt;/p&gt;&#xA;&lt;p&gt;前景用头灯扫了两秒，剩下的交给星光。二十秒是这颗镜头在 14mm 下不拖尾的极限。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>礁石与海</title>
-				<link>https://example.org/photos/sea-longexposure/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/sea-longexposure/</link>
 				<pubDate>Sun, 03 May 2026 19:05:00 +0800</pubDate>
-				<guid>https://example.org/photos/sea-longexposure/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/sea-longexposure/</guid>
 				<description>&lt;p&gt;两块礁石、一片退潮后的水洼，构图其实很简单。&lt;/p&gt;&#xA;&lt;p&gt;加十档减光镜，两分钟曝光，浪被拉成一层薄雾，礁石的黑色就更沉了。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>雾中森林</title>
-				<link>https://example.org/photos/forest-mist/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/forest-mist/</link>
 				<pubDate>Sat, 11 Apr 2026 06:28:00 +0800</pubDate>
-				<guid>https://example.org/photos/forest-mist/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/forest-mist/</guid>
 				<description>&lt;p&gt;雨停之后的第一个早晨，雾从山谷往上爬。树一根一根退到雾里，层次是自己长出来的。&lt;/p&gt;&#xA;&lt;p&gt;不需要后期加对比，中画幅的宽容度把最亮的那束光留住了。&lt;/p&gt;</description>
 			</item>
 	</channel>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>按省份浏览 on 光 与 影</title>
-		<link>https://example.org/provinces/</link>
+		<link>https://wanqian6311.github.io/Gellary/provinces/</link>
 		<description>Recent content in 按省份浏览 on 光 与 影</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,6 +12,6 @@
 			<copyright>wanqian6311</copyright>
 		
 		
-			<atom:link href="https://example.org/provinces/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wanqian6311.github.io/Gellary/provinces/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

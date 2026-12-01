@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>川西 on 光 与 影</title>
-		<link>https://example.org/tags/%E5%B7%9D%E8%A5%BF/</link>
+		<link>https://wanqian6311.github.io/Gellary/tags/%E5%B7%9D%E8%A5%BF/</link>
 		<description>Recent content in 川西 on 光 与 影</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Sun, 18 Oct 2026 07:12:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/%E5%B7%9D%E8%A5%BF/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wanqian6311.github.io/Gellary/tags/%E5%B7%9D%E8%A5%BF/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>贡嘎日照金山</title>
-				<link>https://example.org/photos/gongga-sunrise/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/gongga-sunrise/</link>
 				<pubDate>Sun, 18 Oct 2026 07:12:00 +0800</pubDate>
-				<guid>https://example.org/photos/gongga-sunrise/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/gongga-sunrise/</guid>
 				<description>&lt;p&gt;在垭口守了三个清晨。前两次云层太厚，第三次天光终于从东南方向压过来，雪线先变成粉色，然后一路烧成金色。&lt;/p&gt;&#xA;&lt;p&gt;只持续了四分钟。长焦压缩之后，山体显得比肉眼看到的更近一些。&lt;/p&gt;</description>
 			</item>
 	</channel>

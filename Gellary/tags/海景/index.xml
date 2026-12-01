@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>海景 on 光 与 影</title>
-		<link>https://example.org/tags/%E6%B5%B7%E6%99%AF/</link>
+		<link>https://wanqian6311.github.io/Gellary/tags/%E6%B5%B7%E6%99%AF/</link>
 		<description>Recent content in 海景 on 光 与 影</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Sun, 03 May 2026 19:05:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/%E6%B5%B7%E6%99%AF/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wanqian6311.github.io/Gellary/tags/%E6%B5%B7%E6%99%AF/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>礁石与海</title>
-				<link>https://example.org/photos/sea-longexposure/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/sea-longexposure/</link>
 				<pubDate>Sun, 03 May 2026 19:05:00 +0800</pubDate>
-				<guid>https://example.org/photos/sea-longexposure/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/sea-longexposure/</guid>
 				<description>&lt;p&gt;两块礁石、一片退潮后的水洼，构图其实很简单。&lt;/p&gt;&#xA;&lt;p&gt;加十档减光镜，两分钟曝光，浪被拉成一层薄雾，礁石的黑色就更沉了。&lt;/p&gt;</description>
 			</item>
 	</channel>

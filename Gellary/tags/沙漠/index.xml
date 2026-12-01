@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>沙漠 on 光 与 影</title>
-		<link>https://example.org/tags/%E6%B2%99%E6%BC%A0/</link>
+		<link>https://wanqian6311.github.io/Gellary/tags/%E6%B2%99%E6%BC%A0/</link>
 		<description>Recent content in 沙漠 on 光 与 影</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Fri, 14 Aug 2026 23:48:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/%E6%B2%99%E6%BC%A0/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wanqian6311.github.io/Gellary/tags/%E6%B2%99%E6%BC%A0/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>沙丘银河</title>
-				<link>https://example.org/photos/desert-milkyway/</link>
+				<link>https://wanqian6311.github.io/Gellary/photos/desert-milkyway/</link>
 				<pubDate>Fri, 14 Aug 2026 23:48:00 +0800</pubDate>
-				<guid>https://example.org/photos/desert-milkyway/</guid>
+				<guid>https://wanqian6311.github.io/Gellary/photos/desert-milkyway/</guid>
 				<description>&lt;p&gt;沙漠里没有一盏多余的人造光，银河的亮度足够把沙脊的轮廓照出来。&lt;/p&gt;&#xA;&lt;p&gt;前景用头灯扫了两秒，剩下的交给星光。二十秒是这颗镜头在 14mm 下不拖尾的极限。&lt;/p&gt;</description>
 			</item>
 	</channel>
