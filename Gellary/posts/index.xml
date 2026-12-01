@@ -1,16 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
-    <channel>
-        <title>All Posts - Levin的小屋</title>
-        <link>https://wanqian6311.github.io/Gellary/posts/</link>
-        <description>All Posts | Levin的小屋</description>
-        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>wanqian6311@1gmail.com (Levin)</managingEditor>
-            <webMaster>wanqian6311@1gmail.com (Levin)</webMaster><lastBuildDate>Sun, 19 Jan 2025 10:45:01 &#43;0800</lastBuildDate><atom:link href="https://wanqian6311.github.io/Gellary/posts/" rel="self" type="application/rss+xml" /><item>
-    <title>照片墙</title>
-    <link>https://wanqian6311.github.io/Gellary/posts/photos/</link>
-    <pubDate>Sun, 19 Jan 2025 10:45:01 &#43;0800</pubDate>
-    <author>Levin</author>
-    <guid>https://wanqian6311.github.io/Gellary/posts/photos/</guid>
-    <description><![CDATA[学习爱好者]]></description>
-</item>
-</channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Levin 的摄影集 on Levin的小屋</title>
+    <link>https://wanqian6311.github.io/Gellary/posts/</link>
+    <description>Recent content in Levin 的摄影集 on Levin的小屋</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-CN</language>
+    <managingEditor>wanqian6311@1gmail.com (Levin)</managingEditor>
+    <webMaster>wanqian6311@1gmail.com (Levin)</webMaster>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://wanqian6311.github.io/Gellary/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>示例相册</title>
+      <link>https://wanqian6311.github.io/Gellary/posts/sample/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><author>wanqian6311@1gmail.com (Levin)</author>
+      <guid>https://wanqian6311.github.io/Gellary/posts/sample/</guid>
+      <description>本相册用于验证 Hugo Gallery 的图片资源、封面与灯箱功能。请勿使用 WebP 图片。</description>
+    </item>
+  </channel>
 </rss>

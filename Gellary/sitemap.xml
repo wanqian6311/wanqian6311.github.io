@@ -1,11 +1,18 @@
-<urlset
-    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-    xmlns:xhtml="http://www.w3.org/1999/xhtml"
-    ><url>
-            <loc>https://wanqian6311.github.io/Gellary/categories/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url><url>
-            <loc>https://wanqian6311.github.io/Gellary/categories/gellary/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url><url>
-            <loc>https://wanqian6311.github.io/Gellary/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url><url>
-            <loc>https://wanqian6311.github.io/Gellary/posts/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url><url>
-            <loc>https://wanqian6311.github.io/Gellary/tags/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url><url>
-            <loc>https://wanqian6311.github.io/Gellary/tags/%E7%85%A7%E7%89%87/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url><url>
-            <loc>https://wanqian6311.github.io/Gellary/posts/photos/</loc><lastmod>2025-01-19T10:45:01&#43;08:00</lastmod></url></urlset>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://wanqian6311.github.io/Gellary/posts/sample/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wanqian6311.github.io/Gellary/posts/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wanqian6311.github.io/Gellary/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wanqian6311.github.io/Gellary/categories/</loc>
+  </url><url>
+    <loc>https://wanqian6311.github.io/Gellary/tags/</loc>
+  </url>
+</urlset>
