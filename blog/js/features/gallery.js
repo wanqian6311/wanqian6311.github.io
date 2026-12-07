@@ -1,0 +1,1 @@
+function e(){lightGallery(document.getElementById("content"),{plugins:[lgThumbnail,lgZoom],selector:".lightgallery",speed:400,hideBarsDelay:2e3,allowMediaOverlap:!0,exThumbImage:"data-thumbnail",toggleThumb:!0,thumbWidth:80,thumbHeight:"60px",actualSize:!1,showZoomInOutIcons:!0,mobileSettings:{controls:!1,showCloseIcon:!1,download:!1,showGestureButtons:!0}})}export{e as default};

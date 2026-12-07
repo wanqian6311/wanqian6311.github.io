@@ -2,58 +2,51 @@
 <hr>
 <p></p>
 <h3 id="1-信息收集"><strong>1. 信息收集</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td><strong>Nmap</strong></td>
         <td>端口扫描与服务识别</td>
-        <td><code>nmap -sV -sC -oA scan 10.10.11.51</code></td>
+        <td><code>nmap -sV -sC -oA scan 10.<wbr>10.<wbr>11.<wbr>51</code></td>
       </tr>
       <tr>
         <td><strong>Masscan</strong></td>
         <td>快速全网扫描</td>
-        <td><code>masscan -p1-65535 10.10.11.51 --rate=1000</code></td>
+        <td><code>masscan -p1-65535 10.<wbr>10.<wbr>11.<wbr>51 --rate=1000</code></td>
       </tr>
       <tr>
         <td><strong>Amass</strong></td>
         <td>子域名枚举</td>
-        <td><code>amass enum -d sequel.htb</code></td>
+        <td><code>amass enum -d sequel.<wbr>htb</code></td>
       </tr>
       <tr>
         <td><strong>Sublist3r</strong></td>
         <td>多源子域名收集</td>
-        <td><code>sublist3r -d sequel.htb</code></td>
+        <td><code>sublist3r -d sequel.<wbr>htb</code></td>
       </tr>
       <tr>
         <td><strong>DNSenum</strong></td>
         <td>DNS 信息枚举</td>
-        <td><code>dnsenum sequel.htb</code></td>
+        <td><code>dnsenum sequel.<wbr>htb</code></td>
       </tr>
       <tr>
         <td><strong>theHarvester</strong></td>
         <td>邮箱/子域名收集</td>
-        <td><code>theHarvester -d sequel.htb -b all</code></td>
+        <td><code>theHarvester -d sequel.<wbr>htb -b all</code></td>
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="2-漏洞扫描"><strong>2. 漏洞扫描</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
@@ -65,17 +58,17 @@
       <tr>
         <td><strong>OpenVAS</strong></td>
         <td>开源漏洞扫描</td>
-        <td><code>omp -u admin -w password --xml=&quot;&lt;target&gt;&lt;hosts&gt;10.10.11.51&lt;/hosts&gt;&lt;/target&gt;&quot;</code></td>
+        <td><code>omp -u admin -w password --xml=&quot;&lt;target&gt;&lt;hosts&gt;10.<wbr>10.<wbr>11.<wbr>51&lt;/hosts&gt;&lt;/target&gt;&quot;</code></td>
       </tr>
       <tr>
         <td><strong>Nikto</strong></td>
         <td>Web 服务漏洞扫描</td>
-        <td><code>nikto -h http://10.10.11.51</code></td>
+        <td><code>nikto -h http://10.<wbr>10.<wbr>11.<wbr>51</code></td>
       </tr>
       <tr>
         <td><strong>Wapiti</strong></td>
         <td>Web 应用漏洞检测</td>
-        <td><code>wapiti -u http://10.10.11.51 -v 2</code></td>
+        <td><code>wapiti -u http://10.<wbr>10.<wbr>11.<wbr>51 -v 2</code></td>
       </tr>
       <tr>
         <td><strong>Lynis</strong></td>
@@ -84,28 +77,24 @@
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="3-漏洞利用"><strong>3. 漏洞利用</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td><strong>Metasploit</strong></td>
         <td>综合漏洞利用框架</td>
-        <td><code>use exploit/windows/smb/ms17_010_eternalblue</code></td>
+        <td><code>use exploit/windows/smb/ms17_<wbr>010_<wbr>eternalblue</code></td>
       </tr>
       <tr>
         <td><strong>SQLMap</strong></td>
         <td>SQL 注入检测与利用</td>
-        <td><code>sqlmap -u &quot;http://10.10.11.51/login&quot; --data=&quot;username=test&amp;password=test&quot;</code></td>
+        <td><code>sqlmap -u &quot;http://10.<wbr>10.<wbr>11.<wbr>51/login&quot; --data=&quot;username=test&amp;password=test&quot;</code></td>
       </tr>
       <tr>
         <td><strong>ExploitDB</strong></td>
@@ -120,60 +109,52 @@
       <tr>
         <td><strong>CrackMapExec</strong></td>
         <td>内网渗透工具</td>
-        <td><code>crackmapexec smb 10.10.11.51 -u users.txt -p passwords.txt</code></td>
+        <td><code>crackmapexec smb 10.<wbr>10.<wbr>11.<wbr>51 -u users.<wbr>txt -p passwords.<wbr>txt</code></td>
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="4-密码破解"><strong>4. 密码破解</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td><strong>Hashcat</strong></td>
         <td>GPU 加速密码破解</td>
-        <td><code>hashcat -m 1000 hashes.txt rockyou.txt</code></td>
+        <td><code>hashcat -m 1000 hashes.<wbr>txt rockyou.<wbr>txt</code></td>
       </tr>
       <tr>
         <td><strong>John the Ripper</strong></td>
         <td>多模式密码破解</td>
-        <td><code>john --format=nt hashes.txt</code></td>
+        <td><code>john --format=nt hashes.<wbr>txt</code></td>
       </tr>
       <tr>
         <td><strong>Hydra</strong></td>
         <td>在线密码爆破</td>
-        <td><code>hydra -L users.txt -P passwords.txt ssh://10.10.11.51</code></td>
+        <td><code>hydra -L users.<wbr>txt -P passwords.<wbr>txt ssh://10.<wbr>10.<wbr>11.<wbr>51</code></td>
       </tr>
       <tr>
         <td><strong>Medusa</strong></td>
         <td>多协议密码爆破</td>
-        <td><code>medusa -h 10.10.11.51 -U users.txt -P passwords.txt -M ssh</code></td>
+        <td><code>medusa -h 10.<wbr>10.<wbr>11.<wbr>51 -U users.<wbr>txt -P passwords.<wbr>txt -M ssh</code></td>
       </tr>
       <tr>
         <td><strong>CeWL</strong></td>
         <td>自定义字典生成</td>
-        <td><code>cewl http://10.10.11.51 -w custom_dict.txt</code></td>
+        <td><code>cewl http://10.<wbr>10.<wbr>11.<wbr>51 -w custom_<wbr>dict.<wbr>txt</code></td>
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="5-后渗透与横向移动"><strong>5. 后渗透与横向移动</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
@@ -185,7 +166,7 @@
       <tr>
         <td><strong>BloodHound</strong></td>
         <td>Active Directory 攻击路径分析</td>
-        <td><code>SharpHound.exe -c All</code></td>
+        <td><code>SharpHound.<wbr>exe -c All</code></td>
       </tr>
       <tr>
         <td><strong>Empire</strong></td>
@@ -204,16 +185,12 @@
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="6-报告生成"><strong>6. 报告生成</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
@@ -230,7 +207,7 @@
       <tr>
         <td><strong>Metasploit</strong></td>
         <td>导出扫描结果</td>
-        <td><code>db_export -f xml report.xml</code></td>
+        <td><code>db_<wbr>export -f xml report.<wbr>xml</code></td>
       </tr>
       <tr>
         <td><strong>Faraday</strong></td>
@@ -239,23 +216,19 @@
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="7-无线网络渗透"><strong>7. 无线网络渗透</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td><strong>Aircrack-ng</strong></td>
         <td>无线网络破解</td>
-        <td><code>aircrack-ng -w rockyou.txt capture.cap</code></td>
+        <td><code>aircrack-ng -w rockyou.<wbr>txt capture.<wbr>cap</code></td>
       </tr>
       <tr>
         <td><strong>Kismet</strong></td>
@@ -274,16 +247,12 @@
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="8-社会工程学"><strong>8. 社会工程学</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
@@ -304,16 +273,12 @@
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="9-逆向工程"><strong>9. 逆向工程</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
@@ -325,7 +290,7 @@
       <tr>
         <td><strong>Radare2</strong></td>
         <td>命令行逆向工具</td>
-        <td><code>r2 -A binary_file</code></td>
+        <td><code>r2 -A binary_<wbr>file</code></td>
       </tr>
       <tr>
         <td><strong>IDA Pro</strong></td>
@@ -335,20 +300,16 @@
       <tr>
         <td><strong>Binwalk</strong></td>
         <td>固件分析与提取</td>
-        <td><code>binwalk firmware.bin</code></td>
+        <td><code>binwalk firmware.<wbr>bin</code></td>
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="10-其他实用工具"><strong>10. 其他实用工具</strong></h3>
-<div class="table-wrapper">
+<div class="table-wrapper" tabindex="0">
   <table>
     <thead>
-      <tr>
-        <th>工具名称</th>
-        <th>用途</th>
-        <th>示例命令</th>
+      <tr><th class="table-head-keep">工具名称</th><th class="table-head-keep">用途</th><th class="table-head-keep">示例命令</th>
       </tr>
     </thead>
     <tbody>
@@ -360,7 +321,7 @@
       <tr>
         <td><strong>Tcpdump</strong></td>
         <td>命令行抓包工具</td>
-        <td><code>tcpdump -i eth0 -w capture.pcap</code></td>
+        <td><code>tcpdump -i eth0 -w capture.<wbr>pcap</code></td>
       </tr>
       <tr>
         <td><strong>Netcat</strong></td>
@@ -374,18 +335,17 @@
       </tr>
     </tbody>
   </table>
-</div>
-<hr>
+</div><hr>
 <h3 id="-工具链集成与自动化"><strong>🔧 工具链集成与自动化</strong></h3>
 <h4 id="1-使用自动化框架"><strong>1. 使用自动化框架</strong></h4>
 <ul>
 <li>
 <p><strong>AutoRecon</strong>：</p>
-<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+<div class="code-block open" style="counter-reset: code-block 0">
     <div class="code-header language-bash">
         <button type="button" class="code-title link-like" aria-expanded="true" aria-label="bash"><svg class="icon arrow" viewBox="0 0 256 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></button>
         <span class="ellipses"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 256a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm168 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm224-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/></svg></span>
-        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="true"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
+        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="false"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
         <button type="button" class="wrap-toggle link-like" title="自动换行" aria-label="自动换行" aria-pressed="false"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.25em" height="1em" aria-hidden="true"><path d="M2 3.5h12M2 8h9.25a2.5 2.5 0 0 1 0 5H8M2 12.5h3.5M9.75 11.25 8 13l1.75 1.75"/></svg></button>
         <button type="button" class="copy link-like" title="复制到剪贴板" aria-label="复制到剪贴板" data-copied="成功" data-copy-failed="失败"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></svg></button><span class="copy-status" role="status"></span>
     </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">autorecon 10.10.11.51</span></span></code></pre></div></div>
@@ -393,11 +353,11 @@
 </li>
 <li>
 <p><strong>Recon-ng</strong>：</p>
-<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+<div class="code-block open" style="counter-reset: code-block 0">
     <div class="code-header language-bash">
         <button type="button" class="code-title link-like" aria-expanded="true" aria-label="bash"><svg class="icon arrow" viewBox="0 0 256 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></button>
         <span class="ellipses"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 256a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm168 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm224-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/></svg></span>
-        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="true"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
+        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="false"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
         <button type="button" class="wrap-toggle link-like" title="自动换行" aria-label="自动换行" aria-pressed="false"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.25em" height="1em" aria-hidden="true"><path d="M2 3.5h12M2 8h9.25a2.5 2.5 0 0 1 0 5H8M2 12.5h3.5M9.75 11.25 8 13l1.75 1.75"/></svg></button>
         <button type="button" class="copy link-like" title="复制到剪贴板" aria-label="复制到剪贴板" data-copied="成功" data-copy-failed="失败"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></svg></button><span class="copy-status" role="status"></span>
     </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">recon-ng -m recon/domains-hosts/shodan_hostname -c <span class="s2">&#34;set SOURCE sequel.htb&#34;</span></span></span></code></pre></div></div>

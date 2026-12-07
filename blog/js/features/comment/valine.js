@@ -1,0 +1,1 @@
+function r(n){let t=n.config.comment.valine,e=document.querySelector(t.el);if(e){let i=()=>{e.querySelectorAll("img.vimg:not([alt])").forEach(o=>o.setAttribute("alt",""))};new MutationObserver(i).observe(e,{childList:!0,subtree:!0})}new Valine(t)}export{r as default};
